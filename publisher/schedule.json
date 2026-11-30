@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:30:12+09:00",
+  "updated": "2026-11-30T15:11:55+09:00",
   "accounts": {
     "IG_TOKEN_KCULTURE": "korea.money.rules",
     "IG_TOKEN_SUPPORT": "batja.toon",
@@ -1361,6 +1361,50 @@
       "due": "2026-12-01T21:00:00+09:00",
       "caption": "Korea travel: K-ETA free skip ends Dec 31? | Money Alert\n\nZoe's friend plans a trip to Seoul in 2027. Does she need a K-ETA now?\n\nQ. Can I still skip the K-ETA when I visit Korea in 2027?\nA. The free skip for exempt countries ends Dec 31, 2026, unless it is extended. No new date is out yet.\n\n✔ What: the temporary K-ETA exemption ends\n✔ When: Dec 31, 2026 (Korea time)\n✔ Already have a K-ETA? It stays valid until it expires\n\nCheck if your country is on the list. Rules can change, so check k-eta.go.kr before you book. (Source: K-ETA official site. As of Nov 26, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Visiting Korea in 2027? Yes or no?\nFollow for the next money rule. Full story: K-ETA rules (No.2)\n\n#korea #koreatravel #keta #visitkorea #koreatips",
       "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-11-26-alert-keta-dec31-en-202611261501/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261130-018",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-02T20:00:00+09:00",
+      "caption": "医療費控除、10万円こえたら税金が戻る？出産費用の計算👶 シーズン1 第10話\n→ 1年の医療費が10万円をこえた分は、確定申告で所得から引けます。出産育児一時金は差し引いて計算します。\n\n12月、領収書の山を前に「これ全部戻ってくる？」とけんた。\nゆいが計算してみると、一時金を引くのがポイントでした。\n\n✅ 目安：医療費 − 保険などの補てん − 10万円(所得が少ない人は所得の5%)\n✅ 対象：妊婦健診・検査・通院費、出産で入院する時のタクシー代など\n✅ 家族の分：生計が同じ家族の医療費は合算できます\n\n📍 申告先：税務署(確定申告・e-Taxも可)。医療費控除の明細書をつけて出します\n※戻るのは医療費そのものではなく、払った所得税の一部です。くわしくは国税庁のサイトで確認してください\n※出典：国税庁 タックスアンサー No.1120・No.1124 基準日 2026.11.30\n\n💬 医療費のレシート、とってある？ とってない？\n📌 保存して、パートナーにも送ってね\n🔔 次回：赤ちゃん1人で、いくらもらえた？ シーズン1まとめ (11)\n\n#もらえるお金 #子育て支援 #医療費控除 #確定申告 #出産準備",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-11-30-ep10-iryohi-kojo-202611301512/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261130-093",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-02T21:00:00+09:00",
+      "caption": "Korea pension: leave = money gone? | Korea Money Rules No.9\n\nZoe worked in Seoul for 2 years and packed her bags to go home. She never claimed her pension. Mina stopped her at the door.\n\nQ. Can foreigners get their Korean pension back when leaving Korea?\nA. Some can. It depends on your country and your visa.\n\n✔ Lump-sum refund: what you paid in + interest\n✔ Who: treaty countries, countries that pay Koreans the same, or E-9 / H-2 visa\n✔ When: after you leave Korea, or up to 1 month before with your ticket (airport pay service at Incheon)\n\nYou have 5 years to claim. Rules differ by country and visa, and rules can change. Ask NPS at 1355. (Source: National Pension Service. As of Nov 30, 2026)\n\nSave this 📌 Send it to a friend in Korea.\n💬 Leaving Korea soon? Yes or no?\nFollow for the next money rule. Next: The ₩500 you forget at the subway (No.10)\n\n#korea #lifeinkorea #koreapension #workinkorea #koreatips",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-11-30-toon09-pension-refund-en-202611301511/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261130-019",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-03T20:00:00+09:00",
+      "caption": "妊娠・出産でもらえるお金、赤ちゃん1人でいくら？シーズン1まとめ👶 第11話\n→ 妊娠〜出産だけで約71万円分の支援(支援給付10万円・妊婦健診の公費約11万円・出産育児一時金50万円)。ほとんどは申請が必要です。\n\nひなたが生まれて1か月。「昔は何ももらえなかったわよ」とお義母さん。\nゆいがシーズン1の10話分をぜんぶ足してみました。\n\n✅ 妊娠・出産：支援給付10万円・健診の公費約11万円・一時金50万円\n✅ 休む・働く：出産手当金(お給料の約3分の2)・育休は手取り10割相当も・時短勤務は賃金の10%\n✅ 子育て：児童手当は高校生年代まで(第3子以降は月3万円)・こども医療費助成・医療費控除\n\n📍 申請先：市区町村・勤め先・健康保険・ハローワーク・税務署など(制度ごとに違います)\n※金額・内容は自治体や働き方によって違います。公式サイトで確認してください\n※出典：こども家庭庁・厚生労働省・協会けんぽ・日本年金機構・国税庁(各話の基準日) まとめ基準日 2026.11.30\n\n💬 いくつ知ってた？ 半分以上？ 半分以下？\n📌 保存して、パートナーにも送ってね\n🔔 次回：シーズン2スタート！ (12)\n\n#もらえるお金 #子育て支援 #出産準備 #妊娠中 #新米ママ",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-11-30-ep11-season1-matome-202611301513/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261130-094",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-03T21:00:00+09:00",
+      "caption": "Korea subway ticket: get ₩500 back? | Quick Q&A\n\nZoe bought a single subway ticket in Seoul. It cost ₩500 more than the fare. Mina told her where that money goes.\n\nQ. Do you get money back for a single subway ticket in Korea?\nA. Yes. The ₩500 deposit comes back at the refund machine.\n\n✔ Single ticket = fare + ₩500 deposit\n✔ After the exit gate, put the card in the deposit refund machine\n✔ The machine gives you ₩500 back (not for T-money cards)\n\nRules can change. (Source: Seoul Metro, VisitKorea. As of Nov 30, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Single ticket or T-money?\nFollow for the next money rule. Next: More subway money tips (No.10)\n\n#korea #koreatravel #seoulsubway #seoultravel #koreatips",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-11-30-qa09-subway-deposit-en-202611301512/toon_reel.mp4",
       "cover_ms": 1000
     }
   ]
