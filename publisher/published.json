@@ -1081,5 +1081,23 @@
     "permalink": "https://www.instagram.com/reel/DgXW8NkBSpd/",
     "media_id": "17879317434650454",
     "note": ""
+  },
+  "kr_support-20261119-044": {
+    "status": "published",
+    "at": "2026-12-01T20:02:15+09:00",
+    "channel": "kr_support",
+    "due": "2026-12-01T20:00:00+09:00",
+    "permalink": "https://www.instagram.com/reel/DgZ0301Kx_S/",
+    "media_id": "18126552796935408",
+    "note": ""
+  },
+  "jp_support-20261126-017": {
+    "status": "published",
+    "at": "2026-12-01T20:02:15+09:00",
+    "channel": "jp_support",
+    "due": "2026-12-01T20:00:00+09:00",
+    "permalink": "https://www.instagram.com/reel/DgZ0-KSBDhf/",
+    "media_id": "17914759755593270",
+    "note": ""
   }
 }
