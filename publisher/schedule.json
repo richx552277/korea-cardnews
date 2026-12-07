@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:30:04+09:00",
+  "updated": "2026-12-07T14:55:19+09:00",
   "accounts": {
     "IG_TOKEN_KCULTURE": "korea.money.rules",
     "IG_TOKEN_SUPPORT": "batja.toon",
@@ -1438,6 +1438,50 @@
       "due": "2026-12-05T21:00:00+09:00",
       "caption": "Korea travel: Seoul day pass, where to buy? | Quick Q&A\n\nZoe wants the ₩5,000 one-day pass, but where do you get it?\n\nQ. Where can I buy the Climate Card pass in Seoul?\nA. At subway station information centers. Some convenience stores sell it too.\n\n✔ The card costs ₩3,000. Then charge a pass on it.\n✔ 1 day ₩5,000 · 2 days ₩8,000 · 3 days ₩10,000 · 5 days ₩15,000 · 7 days ₩20,000.\n✔ The pass starts on the day you charge it.\n\nSeoul bikes and some lines outside Seoul are not included. Rules can change. (Source: Seoul Metropolitan Government. As of Dec 2, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 How many days in Seoul?\nFull story: Korea Money Rules No.10. Follow for the next money rule.\n\n#korea #koreatravel #seoultravel #seoulsubway #climatecard",
       "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-02-qa10-day-pass-en-202612021512/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261207-023",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-07T20:00:00+09:00",
+      "caption": "育休明けの保育園、1次締切すぎたら4月入園むり？👶 シーズン2 第1話\n→ 1次のあとに2次募集をする自治体もあります。まずは区のHPで日程を確認。\n\n「保育園は秋に出すものよ」とお義母さん。12月、ひなたは0歳。ゆいは1次の締切をすぎていたことに気づきます。\nけんたと区のHPを見てみると…？\n\n✅ 4月入園の1次締切は自治体ごとにバラバラ（例：大阪市中央区10/15・名古屋市12/10）\n✅ 2次募集がある自治体も（例：大阪市平野区 1/8〜2/5・横浜市泉区 12/23〜）\n✅ 生後何か月から入れるか、生まれる前に申し込めるかも自治体・園によって違います\n\n📍 申込先：住んでいる市区町村の窓口（区役所など）\n※日程・条件・必要書類は自治体によって違います。必ず公式サイトで確認を\n※出典：大阪市・名古屋市・横浜市 各区公式サイト／基準日 2026.12.07\n\n💬 保育園の申込、もう出した？ まだ？\n📌 保存して、パートナーにも送ってね\n🔔 次回予告：働いてなくても保育園に通える？こども誰でも通園制度（2）\n\n#もらえるお金 #子育て支援 #保育園 #保活 #0歳ママ",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-07-ep12-hoikuen-moushikomi-202612071455/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261207-097",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-07T21:00:00+09:00",
+      "caption": "Korea tax refund: skip papers? | Korea Money Rules No.11\n\nZoe got an HR email about \"year-end tax\" in January and almost deleted it. Mina stopped her just in time.\n\nQ. Do foreign workers in Korea need to do year-end tax settlement?\nA. Yes. If you earn a salary in Korea, the same rules as Korean workers apply.\n\n✔ January: your company asks for papers. Send them by HR's date.\n✔ February: tax is settled in your pay. Paid too much? You get money back.\n✔ English help line: 1588-0560. Want the 19% flat tax? Ask now (see No.3).\n\nRefunds differ by person, and rules can change. Missed it? You may still file in May, ask NTS. (Source: National Tax Service Korea. As of Dec 7, 2026)\n\nSave this for tax time 📌 Send it to a friend in Korea.\n💬 Did you get a tax refund? Yes or no?\nFollow for the next money rule. Next: The clinic tax refund is gone? (No.12)\n\n#korea #lifeinkorea #koreatax #workinkorea #expatkorea",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-07-toon11-year-end-tax-en-202612071455/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261207-024",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-08T20:00:00+09:00",
+      "caption": "親を扶養に入れたら控除48万円？年金生活の親も対象かも👵 第2話\n→ 70歳以上の親は「老人扶養親族」。控除は48万円、同居なら58万円です。\n\n12月、会社の年末調整。けんたは扶養の欄に「ひなた」だけ書こうとしていました。\n「お義母さんは？」とゆい。毎月仕送りしている年金生活のお義母さん、入れられる？\n\n✅ 対象：その年12/31時点で70歳以上の親（老人扶養親族）\n✅ 控除額：48万円（いっしょに住む「同居老親等」なら58万円）\n✅ 条件：親の合計所得が58万円以下（令和7年分から）・生計が同じ・兄弟で控除できるのは1人だけ\n\n📍 手続き：会社員は年末調整の扶養控除等申告書に書く／自営業は確定申告\n※老人ホームに入っている親は同居になりません。軽くなる税金は人によって違います。必ず公式サイトで確認を\n※出典：国税庁 No.1180・No.1182／基準日 2026.12.07\n\n💬 親と同居？ 別居？\n📌 保存して、親を支えている兄弟にも送ってね\n🔔 次回予告：70歳から病院代の上限はいくら？高額療養費（3）\n\n#もらえるお金 #年末調整 #扶養控除 #親の介護 #年金生活",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-07-ep13-oya-fuyo-202612071456/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261207-098",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-08T21:00:00+09:00",
+      "caption": "Korea year-end tax: help in English? | Korea Money Rules Q&A\n\nZoe got tax papers from HR, and every form was in Korean.\n\nQ. Where can foreign workers get year-end tax help in English?\nA. The National Tax Service has an English help line and an English guide.\n\n✔ Call 1588-0560 for English tax help.\n✔ The NTS English site posts a new year-end tax guide each January.\n✔ Ask your HR team first. Your papers go to your company.\n\nRules can change, so check the latest guide. (Source: National Tax Service Korea. As of Dec 7, 2026)\n\nSave this for tax time 📌 Send it to a friend in Korea.\n💬 Do you work in Korea? Yes or no?\nFollow for the next money rule. Full story: Year-end tax rule (No.11)\n\n#korea #lifeinkorea #koreatax #workinkorea #expatkorea",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-07-qa11-tax-help-english-en-202612071455/toon_reel.mp4",
       "cover_ms": 1000
     }
   ]
