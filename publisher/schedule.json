@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:30:10+09:00",
+  "updated": "2026-12-08T14:59:11+09:00",
   "accounts": {
     "IG_TOKEN_KCULTURE": "korea.money.rules",
     "IG_TOKEN_SUPPORT": "batja.toon",
@@ -1474,6 +1474,17 @@
       "cover_ms": 1000
     },
     {
+      "id": "kr_support-20261208-048",
+      "channel": "kr_support",
+      "handle": "batja.toon",
+      "token_env": "IG_TOKEN_SUPPORT",
+      "kind": "reel",
+      "due": "2026-12-08T20:00:00+09:00",
+      "caption": "출산지원금 말고 연말정산 공제 30만원? 👶 육아 생존일기 1\n→ 올해 출산했다면 첫째 30만원, 둘째 50만원, 셋째부터 70만원 세금을 깎아 줘요.\n\n시어머니는 \"애가 8살은 돼야 세금 깎아 준대~\" 하셨는데,\n금동이가 \"올해 낳은 아기는 따로 공제래!\" 하고 알려 줬어요.\n\n✅ 출산·입양 세액공제: 첫째 30만원 · 둘째 50만원 · 셋째 이상 70만원\n✅ 대상: 그해 출산하거나 입양 신고한 자녀\n✅ 방법: 1월 회사 연말정산 때 아기를 부양가족으로 올리기(맞벌이면 부부 중 1명)\n\nQ. 연말정산 때 놓치면 끝인가요?\nA. 5월 종합소득세 신고나 홈택스 경정청구로 바로잡을 수 있어요.\n\n⚠ 낼 세금이 있어야 깎아 줘요. 사람마다 결과가 다르고 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 연말정산 담당인 남편(아내)한테 보내 두세요.\n👉 다음 생존일기: 산후조리원비도 연말정산 공제될까? 팔로우하고 다음 화 받기\n💬 올해 출산했어요? 아직이에요?\n\n출처: 국세청 세액공제 안내 · 소득세법 제59조의2 (기준일 2026.12.08)\n\n#받을건받자툰 #육아지원금 #정부지원금 #연말정산 #출산공제",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-08-sv01-yearend-birth-credit-202612081459/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
       "id": "jp_cardnews-20261207-098",
       "channel": "jp_cardnews",
       "handle": "korea.money.rules",
@@ -1496,6 +1507,28 @@
       "cover_ms": 1000
     },
     {
+      "id": "kr_support-20261208-050",
+      "channel": "kr_support",
+      "handle": "batja.toon",
+      "token_env": "IG_TOKEN_SUPPORT",
+      "kind": "reel",
+      "due": "2026-12-09T20:00:00+09:00",
+      "caption": "출산지원금 말고 연말정산 공제, 맞벌이면 둘 다 받나? 👶 Q&A (16)\n→ 아니에요. 아기를 부양가족으로 올린 한 사람만 받아요.\n\n금동이는 \"둘 다 올리면 60만원?\" 하고 계산기부터 꺼냈지만,\n지원이가 아기는 부부 중 한 명만 올릴 수 있다고 알려 줬어요.\n\n✅ 출산·입양 세액공제: 첫째 30만원 · 둘째 50만원 · 셋째 이상 70만원\n✅ 맞벌이: 아기를 부양가족으로 올린 1명만 공제\n✅ 놓쳤다면: 5월 종합소득세 신고나 홈택스 경정청구\n\nQ. 누구 쪽에 올리는 게 좋아요?\nA. 낼 세금이 있어야 깎아 줘서, 보통 세금을 더 내는 쪽이 유리할 수 있어요. 집마다 달라요.\n\n⚠ 사람마다 결과가 다르고 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두세요.\n👉 본편: 육아 생존일기 1 「올해 낳으면 30만원」 · 팔로우하고 다음 화 받기\n💬 누구 쪽에 올려요? 남편 쪽? 아내 쪽?\n\n출처: 국세청 세액공제 안내 · 소득세법 제59조의2 (기준일 2026.12.08)\n\n#받을건받자툰 #육아지원금 #정부지원금 #연말정산 #맞벌이",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-08-qa16-dual-income-birth-credit-202612081459/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261208-099",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-09T21:00:00+09:00",
+      "caption": "Korea clinic tax refund: ₩0 now? | Korea Money Rules No.12\n\nZoe planned a skin clinic visit in Seoul with an old blog post. \"10% back,\" it said. At the counter, she learned the refund is gone.\n\nQ. Can tourists still get VAT back on cosmetic care in Korea?\nA. No. The clinic VAT refund for tourists ended on Dec 31, 2025.\n\n✔ Until 2025: tourists got the VAT back on cosmetic care at clinics.\n✔ From 2026: no refund. On a ₩3M bill, about ₩270K is not coming back.\n✔ Shopping tax refund still works at tax-free shops (see No.1).\n\nBills to bring it back exist, but they are not law yet. Check before you book. Rules can change. (Source: National Assembly Budget Office. As of Dec 8, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Did you know it ended? Yes or no?\nFollow for the next money rule. Next: Your pay goes up Jan 1? (No.13)\n\n#korea #koreatravel #koreataxrefund #seoultravel #travelkorea",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-08-toon12-clinic-vat-end-en-202612081459/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
       "id": "jp_support-20261207-024",
       "channel": "jp_support",
       "handle": "moraeru.manga",
@@ -1504,6 +1537,50 @@
       "due": "2026-12-10T20:00:00+09:00",
       "caption": "親を扶養に入れたら控除48万円？年金生活の親も対象かも👵 第2話\n→ 70歳以上の親は「老人扶養親族」。控除は48万円、同居なら58万円です。\n\n12月、会社の年末調整。けんたは扶養の欄に「ひなた」だけ書こうとしていました。\n「お義母さんは？」とゆい。毎月仕送りしている年金生活のお義母さん、入れられる？\n\n✅ 対象：その年12/31時点で70歳以上の親（老人扶養親族）\n✅ 控除額：48万円（いっしょに住む「同居老親等」なら58万円）\n✅ 条件：親の合計所得が58万円以下（令和7年分から）・生計が同じ・兄弟で控除できるのは1人だけ\n\n📍 手続き：会社員は年末調整の扶養控除等申告書に書く／自営業は確定申告\n※老人ホームに入っている親は同居になりません。軽くなる税金は人によって違います。必ず公式サイトで確認を\n※出典：国税庁 No.1180・No.1182／基準日 2026.12.07\n\n💬 親と同居？ 別居？\n📌 保存して、親を支えている兄弟にも送ってね\n🔔 次回予告：70歳から病院代の上限はいくら？高額療養費（3）\n\n#もらえるお金 #年末調整 #扶養控除 #親の介護 #年金生活",
       "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-07-ep13-oya-fuyo-202612071456/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "kr_support-20261208-048-reel",
+      "channel": "kr_support",
+      "handle": "batja.toon",
+      "token_env": "IG_TOKEN_SUPPORT",
+      "kind": "reel",
+      "due": "2026-12-10T20:00:00+09:00",
+      "caption": "출산지원금 말고 연말정산 공제 30만원? 👶 육아 생존일기 1\n→ 올해 출산했다면 첫째 30만원, 둘째 50만원, 셋째부터 70만원 세금을 깎아 줘요.\n\n시어머니는 \"애가 8살은 돼야 세금 깎아 준대~\" 하셨는데,\n금동이가 \"올해 낳은 아기는 따로 공제래!\" 하고 알려 줬어요.\n\n✅ 출산·입양 세액공제: 첫째 30만원 · 둘째 50만원 · 셋째 이상 70만원\n✅ 대상: 그해 출산하거나 입양 신고한 자녀\n✅ 방법: 1월 회사 연말정산 때 아기를 부양가족으로 올리기(맞벌이면 부부 중 1명)\n\nQ. 연말정산 때 놓치면 끝인가요?\nA. 5월 종합소득세 신고나 홈택스 경정청구로 바로잡을 수 있어요.\n\n⚠ 낼 세금이 있어야 깎아 줘요. 사람마다 결과가 다르고 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 연말정산 담당인 남편(아내)한테 보내 두세요.\n👉 다음 생존일기: 산후조리원비도 연말정산 공제될까? 팔로우하고 다음 화 받기\n💬 올해 출산했어요? 아직이에요?\n\n출처: 국세청 세액공제 안내 · 소득세법 제59조의2 (기준일 2026.12.08)\n\n#받을건받자툰 #육아지원금 #정부지원금 #연말정산 #출산공제",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-08-sv01-yearend-birth-credit-202612081500/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261208-100",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-10T21:00:00+09:00",
+      "caption": "Korea tax refund: is shopping still OK? | Korea Money Rules\n\nThe clinic VAT refund ended (see No.12). Zoe panicked about her shopping bags. Good news: the shopping tax refund still works.\n\nQ. Can tourists still get a tax refund on shopping in Korea?\nA. Yes. At tax-free shops, if you stay in Korea under 6 months.\n\n✔ Spend ₩15,000 or more in one bill.\n✔ Show your passport when you pay.\n✔ Leave Korea within 3 months of buying.\n\nRules can change, so check at the shop. (Source: Korea Tourism Organization. As of Nov 10, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\nFollow for the next money rule. Full story: No.12\n\n#korea #koreatravel #koreataxrefund #seoulshopping #travelkorea",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-08-qa12-shopping-refund-en-202612081459/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261208-025",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-11T20:00:00+09:00",
+      "caption": "こども誰でも通園制度、働いてないと使えない？👶 もらえるお金 サバイバル日記 第2話\n→ 親が働いていなくても、生後6か月〜2歳なら月10時間まで使えます\n\nひなた7か月。毎日ワンオペで、少しだけ預けたいゆい。\nでもお義母さんは「働いてないなら預けられないわよ」…けんたが教えてくれたのは、2026年4月から全国で始まった制度。\n\n✅ 対象：保育園などに通っていない生後6か月〜2歳\n✅ 時間：1人 月10時間まで（最大）\n✅ 親の就労は問いません。理由もいりません\n\n📍 申請先：住んでいる市区町村\n※時間・料金・予約方法は自治体や施設によって違います。必ず公式サイトで確認を\n※出典：政府広報オンライン（こども家庭庁）　基準日 2026.12.08\n\n💬 使ってみたい？ まだいいかな？\n📌 保存して、パートナーにも送ってね\n🔔 次回は予防接種、定期と任意のお金の話\n\n#もらえるお金 #子育て支援 #こども誰でも通園制度 #0歳育児 #ワンオペ育児",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-08-sv03-daredemo-tsuen-202612081500/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261208-026",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-12T20:00:00+09:00",
+      "caption": "こども誰でも通園制度、保育園に通っていても使える？👶 もらえるお金 よくある質問\n→ 対象は、保育園などに通っていない生後6か月〜2歳の子です\n\n「うちの子も使える？」とけんた。\nゆいが調べると、保育園などに通っていない子のための制度でした。\n\n✅ 対象：保育園などに通っていない子\n✅ 年齢：生後6か月〜2歳\n✅ 時間：1人 月10時間まで（最大）\n\n📍 申請先：住んでいる市区町村\n※時間・料金・予約方法は自治体や施設によって違います。必ず公式サイトで確認を\n※出典：政府広報オンライン（こども家庭庁）　基準日 2026.12.08\n\n💬 保育園、通ってる？ まだ？\n📌 保存して、パートナーにも送ってね\n🔔 くわしくはサバイバル日記 第2話へ\n\n#もらえるお金 #子育て支援 #こども誰でも通園制度 #0歳育児 #保育園",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-08-qa19-tsuen-hoikuen-202612081500/toon_reel.mp4",
       "cover_ms": 1000
     }
   ]
