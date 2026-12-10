@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:30:10+09:00",
+  "updated": "2026-12-10T13:24:57+09:00",
   "accounts": {
     "IG_TOKEN_KCULTURE": "korea.money.rules",
     "IG_TOKEN_SUPPORT": "batja.toon",
@@ -1540,14 +1540,14 @@
       "cover_ms": 1000
     },
     {
-      "id": "kr_support-20261208-048-reel",
+      "id": "kr_support-20261209-051",
       "channel": "kr_support",
       "handle": "batja.toon",
       "token_env": "IG_TOKEN_SUPPORT",
       "kind": "reel",
       "due": "2026-12-10T20:00:00+09:00",
-      "caption": "출산지원금 말고 연말정산 공제 30만원? 👶 육아 생존일기 1\n→ 올해 출산했다면 첫째 30만원, 둘째 50만원, 셋째부터 70만원 세금을 깎아 줘요.\n\n시어머니는 \"애가 8살은 돼야 세금 깎아 준대~\" 하셨는데,\n금동이가 \"올해 낳은 아기는 따로 공제래!\" 하고 알려 줬어요.\n\n✅ 출산·입양 세액공제: 첫째 30만원 · 둘째 50만원 · 셋째 이상 70만원\n✅ 대상: 그해 출산하거나 입양 신고한 자녀\n✅ 방법: 1월 회사 연말정산 때 아기를 부양가족으로 올리기(맞벌이면 부부 중 1명)\n\nQ. 연말정산 때 놓치면 끝인가요?\nA. 5월 종합소득세 신고나 홈택스 경정청구로 바로잡을 수 있어요.\n\n⚠ 낼 세금이 있어야 깎아 줘요. 사람마다 결과가 다르고 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 연말정산 담당인 남편(아내)한테 보내 두세요.\n👉 다음 생존일기: 산후조리원비도 연말정산 공제될까? 팔로우하고 다음 화 받기\n💬 올해 출산했어요? 아직이에요?\n\n출처: 국세청 세액공제 안내 · 소득세법 제59조의2 (기준일 2026.12.08)\n\n#받을건받자툰 #육아지원금 #정부지원금 #연말정산 #출산공제",
-      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-08-sv01-yearend-birth-credit-202612081500/toon_reel.mp4",
+      "caption": "출산지원금 말고 산후조리원비 200만원 공제? 🍼 육아 생존일기 2\n→ 출산 1회당 200만원까지 의료비에 넣어요. 지금은 연봉 제한이 없어요.\n\n조리원 2주는 천국이었는데, 금동이가 「우리 연봉 합치면 7천 넘어서 안 된대」라고 해요.\n찾아보니 그건 도입 때 얘기였어요. 서랍 속 조리원 영수증부터 꺼냈어요.\n\n✅ 산후조리원 비용: 출산 1회당 200만원까지 의료비에 포함\n✅ 의료비 세액공제 15% → 조리원비만 보면 최대 30만원\n✅ 1월 회사 연말정산 때 조리원 영수증 제출, 놓치면 5월에 바로잡기\n\nQ. 쌍둥이면 400만원까지 되나요?\nA. 아니요. 아기 수가 아니라 출산 1회 기준 200만원이에요.\n\n⚠ 의료비 합계가 총급여 3%를 넘는 부분부터 공제돼요. 실손보험으로 돌려받은 돈은 빠져요. 제도는 바뀔 수 있으니 국세청 누리집(상담 126)에서 확인하세요.\n📌 멈춰서 보려면 저장해 두고, 연말정산 때 다시 보세요.\n👉 다음 화: 올해 안에 안 쓰면 사라지는 돈? (생존일기 3)\n💬 조리원 다녀왔어요? 집에서 했어요?\n\n출처: 소득세법 시행령 제118조의5, 국세청, 정책브리핑 · 기준일 2026.12.09\n\n#받을건받자툰 #연말정산 #산후조리원 #출산지원금 #육아지원금",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-09-sv02-postpartum-care-credit-202612091122/toon_reel.mp4",
       "cover_ms": 1000
     },
     {
@@ -1573,14 +1573,14 @@
       "cover_ms": 1000
     },
     {
-      "id": "kr_support-20261209-051",
+      "id": "kr_support-20261209-053",
       "channel": "kr_support",
       "handle": "batja.toon",
       "token_env": "IG_TOKEN_SUPPORT",
       "kind": "reel",
       "due": "2026-12-11T20:00:00+09:00",
-      "caption": "출산지원금 말고 산후조리원비 200만원 공제? 🍼 육아 생존일기 2\n→ 출산 1회당 200만원까지 의료비에 넣어요. 지금은 연봉 제한이 없어요.\n\n조리원 2주는 천국이었는데, 금동이가 「우리 연봉 합치면 7천 넘어서 안 된대」라고 해요.\n찾아보니 그건 도입 때 얘기였어요. 서랍 속 조리원 영수증부터 꺼냈어요.\n\n✅ 산후조리원 비용: 출산 1회당 200만원까지 의료비에 포함\n✅ 의료비 세액공제 15% → 조리원비만 보면 최대 30만원\n✅ 1월 회사 연말정산 때 조리원 영수증 제출, 놓치면 5월에 바로잡기\n\nQ. 쌍둥이면 400만원까지 되나요?\nA. 아니요. 아기 수가 아니라 출산 1회 기준 200만원이에요.\n\n⚠ 의료비 합계가 총급여 3%를 넘는 부분부터 공제돼요. 실손보험으로 돌려받은 돈은 빠져요. 제도는 바뀔 수 있으니 국세청 누리집(상담 126)에서 확인하세요.\n📌 멈춰서 보려면 저장해 두고, 연말정산 때 다시 보세요.\n👉 다음 화: 올해 안에 안 쓰면 사라지는 돈? (생존일기 3)\n💬 조리원 다녀왔어요? 집에서 했어요?\n\n출처: 소득세법 시행령 제118조의5, 국세청, 정책브리핑 · 기준일 2026.12.09\n\n#받을건받자툰 #연말정산 #산후조리원 #출산지원금 #육아지원금",
-      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-09-sv02-postpartum-care-credit-202612091122/toon_reel.mp4",
+      "caption": "출산지원금 첫만남이용권 200만원, 2년 지나면 0원? 💳 육아 생존일기 3\n→ 태어난 날부터 2년 안에 써야 해요. 남은 돈은 자동으로 사라져요.\n\n시어머니는 「작은애네 바우처 남았대. 천천히 쓰면 돼~」 하셨어요.\n그런데 조카는 2024년 12월생. 금동이가 계산해 보더니 소리쳤어요. 「이번 달이 끝이야!」\n\n✅ 첫만남이용권: 첫째 200만원, 둘째부터 300만원(국민행복카드)\n✅ 사용기한: 2024년 이후 출생아는 태어난 날부터 2년\n✅ 임신·출산 진료비 바우처도 출산일부터 2년, 남은 돈은 자동 소멸\n\nQ. 못 쓴 돈은 현금으로 돌려받나요?\nA. 아니요. 기간이 지나면 잔액은 자동으로 사라져요.\n\n⚠ 끝나는 정확한 날짜는 카드사 앱이나 복지로에서 확인하세요. 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 2024년생 아이 키우는 동생·친구에게 보내 주세요.\n👉 다음 화: 겨울방학, 아이 맡길 곳과 돌봄 지원 (생존일기 4)\n💬 바우처 다 썼어요? 아직 남았어요?\n\n출처: 보건복지부 임신·출산진료비지원, 복지로 국민행복카드 · 기준일 2026.12.09\n\n#받을건받자툰 #첫만남이용권 #출산지원금 #육아지원금 #정부지원금",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-09-sv03-voucher-expiry-202612091122/toon_reel.mp4",
       "cover_ms": 1000
     },
     {
@@ -1606,17 +1606,6 @@
       "cover_ms": 1000
     },
     {
-      "id": "kr_support-20261209-053",
-      "channel": "kr_support",
-      "handle": "batja.toon",
-      "token_env": "IG_TOKEN_SUPPORT",
-      "kind": "reel",
-      "due": "2026-12-12T20:00:00+09:00",
-      "caption": "출산지원금 첫만남이용권 200만원, 2년 지나면 0원? 💳 육아 생존일기 3\n→ 태어난 날부터 2년 안에 써야 해요. 남은 돈은 자동으로 사라져요.\n\n시어머니는 「작은애네 바우처 남았대. 천천히 쓰면 돼~」 하셨어요.\n그런데 조카는 2024년 12월생. 금동이가 계산해 보더니 소리쳤어요. 「이번 달이 끝이야!」\n\n✅ 첫만남이용권: 첫째 200만원, 둘째부터 300만원(국민행복카드)\n✅ 사용기한: 2024년 이후 출생아는 태어난 날부터 2년\n✅ 임신·출산 진료비 바우처도 출산일부터 2년, 남은 돈은 자동 소멸\n\nQ. 못 쓴 돈은 현금으로 돌려받나요?\nA. 아니요. 기간이 지나면 잔액은 자동으로 사라져요.\n\n⚠ 끝나는 정확한 날짜는 카드사 앱이나 복지로에서 확인하세요. 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 2024년생 아이 키우는 동생·친구에게 보내 주세요.\n👉 다음 화: 겨울방학, 아이 맡길 곳과 돌봄 지원 (생존일기 4)\n💬 바우처 다 썼어요? 아직 남았어요?\n\n출처: 보건복지부 임신·출산진료비지원, 복지로 국민행복카드 · 기준일 2026.12.09\n\n#받을건받자툰 #첫만남이용권 #출산지원금 #육아지원금 #정부지원금",
-      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-09-sv03-voucher-expiry-202612091122/toon_reel.mp4",
-      "cover_ms": 1000
-    },
-    {
       "id": "jp_cardnews-20261209-102",
       "channel": "jp_cardnews",
       "handle": "korea.money.rules",
@@ -1625,17 +1614,6 @@
       "due": "2026-12-12T21:00:00+09:00",
       "caption": "Korea min wage: Jan work, Feb payday? | Korea Money Rules\n\nZoe gets paid on the 10th of next month. So her January work is paid in February. Which hourly rate should she see?\n\nQ. If I work in January but get paid in February, do I get the 2027 minimum wage in Korea?\nA. Yes. The rate follows the day you work, not payday.\n\n✔ Work in December 2026: ₩10,320 per hour.\n✔ Work from Jan 1, 2027: ₩10,700 per hour.\n✔ Part-timers and foreign workers get the same rate.\n\nNot sure about your contract? Call 1350 (Ministry of Employment and Labor). Rules can change. (Source: Ministry of Employment and Labor. As of Dec 9, 2026)\n\nSave this for payday 📌 Send it to a friend in Korea.\nFollow for the next money rule. Full story: No.13\n\n#korea #lifeinkorea #koreaminimumwage #workinkorea #parttimejobkorea",
       "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-09-qa13-feb-payday-en-202612091122/toon_reel.mp4",
-      "cover_ms": 1000
-    },
-    {
-      "id": "kr_support-20261209-051-reel",
-      "channel": "kr_support",
-      "handle": "batja.toon",
-      "token_env": "IG_TOKEN_SUPPORT",
-      "kind": "reel",
-      "due": "2026-12-14T20:00:00+09:00",
-      "caption": "출산지원금 말고 산후조리원비 200만원 공제? 🍼 육아 생존일기 2\n→ 출산 1회당 200만원까지 의료비에 넣어요. 지금은 연봉 제한이 없어요.\n\n조리원 2주는 천국이었는데, 금동이가 「우리 연봉 합치면 7천 넘어서 안 된대」라고 해요.\n찾아보니 그건 도입 때 얘기였어요. 서랍 속 조리원 영수증부터 꺼냈어요.\n\n✅ 산후조리원 비용: 출산 1회당 200만원까지 의료비에 포함\n✅ 의료비 세액공제 15% → 조리원비만 보면 최대 30만원\n✅ 1월 회사 연말정산 때 조리원 영수증 제출, 놓치면 5월에 바로잡기\n\nQ. 쌍둥이면 400만원까지 되나요?\nA. 아니요. 아기 수가 아니라 출산 1회 기준 200만원이에요.\n\n⚠ 의료비 합계가 총급여 3%를 넘는 부분부터 공제돼요. 실손보험으로 돌려받은 돈은 빠져요. 제도는 바뀔 수 있으니 국세청 누리집(상담 126)에서 확인하세요.\n📌 멈춰서 보려면 저장해 두고, 연말정산 때 다시 보세요.\n👉 다음 화: 올해 안에 안 쓰면 사라지는 돈? (생존일기 3)\n💬 조리원 다녀왔어요? 집에서 했어요?\n\n출처: 소득세법 시행령 제118조의5, 국세청, 정책브리핑 · 기준일 2026.12.09\n\n#받을건받자툰 #연말정산 #산후조리원 #출산지원금 #육아지원금",
-      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-09-sv02-postpartum-care-credit-202612091123/toon_reel.mp4",
       "cover_ms": 1000
     },
     {
@@ -1658,17 +1636,6 @@
       "due": "2026-12-14T21:00:00+09:00",
       "caption": "Korea K-ETA 2027: pay ₩10,000? | Korea Money Rules No.14\n\nZoe booked a January trip to Seoul. Old posts said the K-ETA free skip ends Dec 31, so she almost paid ₩10,000 in a hurry. But the rule changed.\n\nQ. Do I need a K-ETA to visit Korea in 2027?\nA. If your country is exempt now, the free skip is extended to Dec 31, 2027.\n\n✔ Free skip extended: until Dec 31, 2027 (KST), for countries and regions exempt now.\n✔ Optional: you can still apply to skip the arrival card. The fee is ₩10,000, and it is not refunded.\n✔ Already have a K-ETA? Use it until it expires. Apply only on k-eta.go.kr.\n\nIt depends on your country, so check the list on k-eta.go.kr. Rules can change. (Source: Korea Tourism Organization. As of Nov 24, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Visiting Korea in 2027? Yes or no?\nFollow for the next money rule. Next: T-money balance refund? (No.15)\n\n#korea #koreatravel #keta #koreatrip #seoultrip",
       "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-10-toon14-keta-2027-en-202612100943/toon_reel.mp4",
-      "cover_ms": 1000
-    },
-    {
-      "id": "kr_support-20261209-053-reel",
-      "channel": "kr_support",
-      "handle": "batja.toon",
-      "token_env": "IG_TOKEN_SUPPORT",
-      "kind": "reel",
-      "due": "2026-12-15T20:00:00+09:00",
-      "caption": "출산지원금 첫만남이용권 200만원, 2년 지나면 0원? 💳 육아 생존일기 3\n→ 태어난 날부터 2년 안에 써야 해요. 남은 돈은 자동으로 사라져요.\n\n시어머니는 「작은애네 바우처 남았대. 천천히 쓰면 돼~」 하셨어요.\n그런데 조카는 2024년 12월생. 금동이가 계산해 보더니 소리쳤어요. 「이번 달이 끝이야!」\n\n✅ 첫만남이용권: 첫째 200만원, 둘째부터 300만원(국민행복카드)\n✅ 사용기한: 2024년 이후 출생아는 태어난 날부터 2년\n✅ 임신·출산 진료비 바우처도 출산일부터 2년, 남은 돈은 자동 소멸\n\nQ. 못 쓴 돈은 현금으로 돌려받나요?\nA. 아니요. 기간이 지나면 잔액은 자동으로 사라져요.\n\n⚠ 끝나는 정확한 날짜는 카드사 앱이나 복지로에서 확인하세요. 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 2024년생 아이 키우는 동생·친구에게 보내 주세요.\n👉 다음 화: 겨울방학, 아이 맡길 곳과 돌봄 지원 (생존일기 4)\n💬 바우처 다 썼어요? 아직 남았어요?\n\n출처: 보건복지부 임신·출산진료비지원, 복지로 국민행복카드 · 기준일 2026.12.09\n\n#받을건받자툰 #첫만남이용권 #출산지원금 #육아지원금 #정부지원금",
-      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-09-sv03-voucher-expiry-202612091123/toon_reel.mp4",
       "cover_ms": 1000
     },
     {
