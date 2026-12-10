@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:00:34+09:00",
+  "updated": "2026-12-10T09:43:53+09:00",
   "accounts": {
     "IG_TOKEN_KCULTURE": "korea.money.rules",
     "IG_TOKEN_SUPPORT": "batja.toon",
@@ -1650,6 +1650,17 @@
       "cover_ms": 1000
     },
     {
+      "id": "jp_cardnews-20261210-103",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-14T21:00:00+09:00",
+      "caption": "Korea K-ETA 2027: pay ₩10,000? | Korea Money Rules No.14\n\nZoe booked a January trip to Seoul. Old posts said the K-ETA free skip ends Dec 31, so she almost paid ₩10,000 in a hurry. But the rule changed.\n\nQ. Do I need a K-ETA to visit Korea in 2027?\nA. If your country is exempt now, the free skip is extended to Dec 31, 2027.\n\n✔ Free skip extended: until Dec 31, 2027 (KST), for countries and regions exempt now.\n✔ Optional: you can still apply to skip the arrival card. The fee is ₩10,000, and it is not refunded.\n✔ Already have a K-ETA? Use it until it expires. Apply only on k-eta.go.kr.\n\nIt depends on your country, so check the list on k-eta.go.kr. Rules can change. (Source: Korea Tourism Organization. As of Nov 24, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Visiting Korea in 2027? Yes or no?\nFollow for the next money rule. Next: T-money balance refund? (No.15)\n\n#korea #koreatravel #keta #koreatrip #seoultrip",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-10-toon14-keta-2027-en-202612100943/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
       "id": "kr_support-20261209-053-reel",
       "channel": "kr_support",
       "handle": "batja.toon",
@@ -1669,6 +1680,17 @@
       "due": "2026-12-15T20:00:00+09:00",
       "caption": "要介護認定、本人が窓口に行かないとダメ？👵 もらえるお金 よくある質問\n→ 家族や地域包括支援センターなどが代わりに申請できる場合があります\n\n「足が痛くて行けないわ」とお義母さん。\nゆいが調べると、本人が行かなくても申請の方法がありました。\n\n✅ 申請先：市区町村の介護保険の窓口\n✅ 代わりに：家族、地域包括支援センター・居宅介護支援事業者など\n✅ 結果：原則、申請から30日以内\n\n📍 申請先：親が住んでいる市区町村\n※代行の方法や必要なものは自治体によって違います。必ず公式サイトで確認を\n※出典：厚生労働省／基準日 2026.12.09\n\n💬 親の住む町の窓口、知ってる？ まだ？\n📌 保存して、親に送ろう！\n🔔 くわしくは 親のお金サバイバル日記 第3話へ\n\n#もらえるお金 #介護保険 #要介護認定 #親孝行 #シニア",
       "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-09-qa20-nintei-dairi-202612091123/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261210-104",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-15T21:00:00+09:00",
+      "caption": "Korea K-ETA: exempt, apply anyway? | Korea Money Rules No.14\n\nZoe does not need a K-ETA. But her friend paid for one anyway. Why?\n\nQ. Should I apply for a K-ETA if my country is exempt?\nA. It is your choice. With a K-ETA, you do not fill in the arrival card.\n\n✔ Benefit: no arrival card at the airport.\n✔ Fee: ₩10,000. It is not refunded.\n✔ Apply only on k-eta.go.kr. The free skip runs until Dec 31, 2027.\n\nIt depends on your country. Rules can change. (Source: Korea Tourism Organization. As of Nov 24, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Would you pay to skip the card? Yes or no?\nFollow for the next money rule. Full story: K-ETA 2027 (No.14)\n\n#korea #koreatravel #keta #seoultrip #koreatrip",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-10-qa14-keta-optional-en-202612100944/toon_reel.mp4",
       "cover_ms": 1000
     }
   ]
