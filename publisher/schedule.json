@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:30:06+09:00",
+  "updated": "2026-12-14T10:26:34+09:00",
   "accounts": {
     "IG_TOKEN_KCULTURE": "korea.money.rules",
     "IG_TOKEN_SUPPORT": "batja.toon",
@@ -1672,6 +1672,17 @@
       "cover_ms": 1000
     },
     {
+      "id": "kr_support-20261214-057",
+      "channel": "kr_support",
+      "handle": "batja.toon",
+      "token_env": "IG_TOKEN_SUPPORT",
+      "kind": "reel",
+      "due": "2026-12-15T20:00:00+09:00",
+      "caption": "혼인지원금 2027, 결혼 혜택 올해로 끝? 💍 육아 생존일기 5\n→ 아니에요. 2027년 1월부터 혼인신고하면 부부에게 현금 100만원(하반기 지급 예정)이에요.\n\n동생이 내년 봄에 결혼한대요. 시어머니는 「내년엔 결혼 혜택 다 없어진대, 올해 얼른 신고해」 하셨죠.\n찾아보니 없어지는 게 아니라, 세금 공제에서 현금 지원으로 바뀌는 거였어요.\n\n✅ 2026년 12월 31일까지 혼인신고: 결혼세액공제 1명당 50만원(부부 최대 100만원)\n✅ 2027년 1월 1일부터 혼인신고: 혼인지원금 부부 100만원(1명당 50만원), 2027 예산 확정\n✅ 기준은 결혼식 날이 아니라 혼인신고한 날\n\nQ. 소득이 많으면 혼인지원금 못 받나요?\nA. 정부안은 소득·나이 요건이 없어요. 신청 방법은 하반기에 발표돼요.\n\n⚠ 세액공제는 낼 세금이 있어야 줄어들어요. 혼인지원금 세부 기준과 지자체 결혼축하금과의 중복 여부는 발표 전이라 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 결혼 앞둔 동생·친구에게 보내 주세요.\n👉 다음 화: 2027년 달라지는 것 ② 출산, 아이맞이지원금 1월생도 1,000만원? (생존일기 6)\n💬 혼인신고, 12월에 할래요? 1월에 할래요?\n\n출처: 국세청 세액공제 안내, 정책브리핑 「2027년 예산 825조 원 확정」·성평등가족부 예산 · 기준일 2026.12.14\n\n#받을건받자툰 #혼인지원금 #결혼지원금 #정부지원금 #신혼부부",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-14-sv05-marriage-2027-202612141027/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
       "id": "jp_cardnews-20261210-104",
       "channel": "jp_cardnews",
       "handle": "korea.money.rules",
@@ -1680,6 +1691,61 @@
       "due": "2026-12-15T21:00:00+09:00",
       "caption": "Korea K-ETA: exempt, apply anyway? | Korea Money Rules No.14\n\nZoe does not need a K-ETA. But her friend paid for one anyway. Why?\n\nQ. Should I apply for a K-ETA if my country is exempt?\nA. It is your choice. With a K-ETA, you do not fill in the arrival card.\n\n✔ Benefit: no arrival card at the airport.\n✔ Fee: ₩10,000. It is not refunded.\n✔ Apply only on k-eta.go.kr. The free skip runs until Dec 31, 2027.\n\nIt depends on your country. Rules can change. (Source: Korea Tourism Organization. As of Nov 24, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Would you pay to skip the card? Yes or no?\nFollow for the next money rule. Full story: K-ETA 2027 (No.14)\n\n#korea #koreatravel #keta #seoultrip #koreatrip",
       "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-10-qa14-keta-optional-en-202612100944/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "kr_support-20261214-058",
+      "channel": "kr_support",
+      "handle": "batja.toon",
+      "token_env": "IG_TOKEN_SUPPORT",
+      "kind": "reel",
+      "due": "2026-12-16T20:00:00+09:00",
+      "caption": "아이맞이지원금 2027, 1월생은 못 받을까? 👶 육아 생존일기 6\n→ 받아요. 국회 심의로 2027년 1월 출생아부터, 첫째 1,000만원(기본지역)이에요.\n\n친구가 1월에 출산 예정이래요. 금동이는 「새 지원금은 7월생부터래, 1월이면 아깝다」 했죠.\n찾아보니 12월 2일 국회에서 대상이 1월 출생아까지 넓어졌어요.\n\n✅ 대상: 2027년 1월 1일 이후 출생아(정부안 7월생 → 국회에서 확대)\n✅ 금액(기본지역): 첫째 1,000만원 · 둘째 1,200만원 · 셋째 이상 1,500만원\n✅ 지급: 출생 후 1년 동안 분기마다 4번 나눠서\n\nQ. 1~6월생은 언제 받나요?\nA. 출생 달부터 기존 첫만남이용권·부모급여·아동수당을 먼저 받고, 7월 이후 이미 받은 금액을 뺀 차액을 한꺼번에 받아요.\n\n⚠ 우대지역은 금액이 더 많아요. 신청 방법·세부 기준은 시행 공고로 확인하세요. 제도는 바뀔 수 있어요.\n📌 멈춰서 보려면 저장해 두고, 출생신고 때 다시 보세요.\n👉 다음 화: 2027년 달라지는 것 ③ 아동기본수당 월 20만원, 몇 살까지? (생존일기 7)\n💬 2027년 우리 아이는 첫째예요? 둘째 이상이에요?\n\n출처: 보건복지부 「2027년 예산 확정」, 정책브리핑 「2027년 예산 825조 원 확정」 · 기준일 2026.12.14\n\n#받을건받자툰 #아이맞이지원금 #출산지원금 #정부지원금 #육아지원금",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/batja-2026-12-14-sv06-baby-grant-2027-202612141027/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261214-029",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-16T20:00:00+09:00",
+      "caption": "予防接種、0歳はぜんぶ自腹？定期接種は公費💉 もらえるお金 シーズン2 第3話\n→ 定期接種は住んでいる市町村で受ければ公費。多くの市町村で自己負担はありません。\n\n「ワクチンって高いのよ」とお義母さん。ひなたはもうすぐ生後2か月、ゆいは何万円もかかるのかと不安に。\n先輩ママに聞いてみると「定期接種は市から券が届くよ」…？\n\n✅ 定期接種（ヒブ・小児用肺炎球菌・B型肝炎・ロタ・五種混合・BCGなど）は公費\n✅ 任意接種（おたふくかぜなど）は原則自己負担。助成がある自治体も\n✅ 対象年齢をすぎると、定期接種でも任意あつかい（自己負担）\n\n📍 申込先：届いた予診票を持って、市町村が指定する医療機関で予約\n※費用・助成・里帰り先での接種方法は自治体によって違います。必ず公式サイトで確認を\n※出典：厚生労働省「予防接種 よくある質問」ほか／基準日 2026.12.14\n\n💬 任意接種も受ける？ 迷い中？\n📌 保存して、パートナーにも送ってね\n🔔 次回予告：赤ちゃんの入院費、いくらかかる？（4）\n\n#もらえるお金 #子育て支援 #予防接種 #0歳ママ #赤ちゃんのいる生活",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-14-ep14-yobou-sesshu-202612141027/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261214-105",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-16T21:00:00+09:00",
+      "caption": "Korea travel: ₩18,000 on T-money? | Korea Money Rules No.15\n\nZoe flies home tomorrow. Her friends said \"keep the card as a souvenir,\" but it still had ₩18,000 on it.\n\nQ. Can I get my T-money balance back before I leave Korea?\nA. Yes. A convenience store can refund a small balance for a ₩500 fee.\n\n✔ Refund fee: ₩500. With ₩18,000 left, you get ₩17,500.\n✔ Store limit: about ₩20,000–₩30,000, depending on the store. Bigger amounts: T-money Town.\n✔ The card price is not refunded. A tiny balance? Just spend it.\n\nLimits depend on the store, so ask the cashier. Rules can change. (Source: T-money, VisitKorea. As of Dec 14, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Money left on your card? Yes or no?\nFollow for the next money rule. Next: Leaving Korea? Stop your health bill (No.16)\n\n#korea #koreatravel #tmoney #seoultrip #koreatrip",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-14-toon15-tmoney-refund-en-202612141026/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_support-20261214-030",
+      "channel": "jp_support",
+      "handle": "moraeru.manga",
+      "token_env": "IG_TOKEN_ROMANCE_JP",
+      "kind": "reel",
+      "due": "2026-12-17T20:00:00+09:00",
+      "caption": "手すり工事、ぜんぶ自腹？介護保険の住宅改修は20万円まで👵 第4話\n→ 介護保険で20万円までの工事が対象。原則9割（最大18万円）が給付されます。\n\nお義母さんの家、玄関の段差でふらっ。「工事なんて高いからいいわよ」と言うけれど…\nけんたとゆいが調べると、介護保険で手すりの工事ができると分かりました。\n\n✅ 住宅改修の限度額は生涯20万円（要支援・要介護どちらも同じ）\n✅ 自己負担は原則1割（所得によって2〜3割）、20万円内なら何回かに分けてもOK\n✅ 工事の「前」に市町村へ申請。手すり・段差の解消など、対象の工事が決まっています\n\n📍 申込先：ケアマネジャー（要支援は地域包括支援センター）に相談して、市町村へ\n※書類・支払い方法は自治体によって違います。必ず公式サイトで確認を\n※出典：厚生労働省「介護保険における住宅改修」／基準日 2026.12.14\n\n💬 親の家、手すりある？ ない？\n📌 保存して、きょうだいにも送ってね\n🔔 次回予告：介護ベッド、買うの？借りるの？福祉用具（5）\n\n#もらえるお金 #介護保険 #住宅改修 #親の介護 #手すり",
+      "video_url": "https://raw.githubusercontent.com/richx552277/JP-GoodSpeaking/main/reels/moraeru-2026-12-14-ep15-jutaku-kaishu-202612141028/toon_reel.mp4",
+      "cover_ms": 1000
+    },
+    {
+      "id": "jp_cardnews-20261214-106",
+      "channel": "jp_cardnews",
+      "handle": "korea.money.rules",
+      "token_env": "IG_TOKEN_KCULTURE",
+      "kind": "reel",
+      "due": "2026-12-17T21:00:00+09:00",
+      "caption": "Korea travel: ₩3,000 on T-money, refund? | Quick Q&A No.15\n\nZoe has only ₩3,000 left on her card. Is a refund worth it?\n\nQ. Should I refund a small T-money balance before I leave Korea?\nA. A store refund takes a ₩500 fee. For a small balance, spending it is often better.\n\n✔ Refund ₩3,000 → you get ₩2,500.\n✔ Spend it → you use all ₩3,000. Many stores take T-money.\n✔ The card price is not refunded either way.\n\nAsk the store if you are not sure. Rules can change. (Source: T-money, VisitKorea. As of Dec 14, 2026)\n\nSave this for your trip 📌 Send it to your travel buddy.\n💬 Refund or spend it? Pick one!\nFollow for the next money rule. Full story: T-money refund (No.15)\n\n#korea #koreatravel #tmoney #seoultrip #koreatrip",
+      "video_url": "https://raw.githubusercontent.com/richx552277/korea-cardnews/main/reels/2026-12-14-qa15-small-balance-en-202612141026/toon_reel.mp4",
       "cover_ms": 1000
     }
   ]
